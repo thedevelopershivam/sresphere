@@ -1,0 +1,7 @@
+
+[27-Jan-2025 07:22:42 UTC] PHP Warning:  Undefined array key "userId" in /home/z99iszaulpmi/public_html/admin-panel/backend/courses.php on line 107
+[27-Jan-2025 07:22:42 UTC] PHP Warning:  Undefined variable $create in /home/z99iszaulpmi/public_html/admin-panel/backend/courses.php on line 113
+[13-Feb-2025 03:08:00 UTC] PHP Warning:  Undefined array key "old_file" in /home/z99iszaulpmi/public_html/admin-panel/backend/retreat-data.php on line 16
+[13-Feb-2025 03:08:00 UTC] PHP Warning:  Undefined array key "old_file" in /home/z99iszaulpmi/public_html/admin-panel/backend/retreat-data.php on line 17
+[13-Feb-2025 03:08:00 UTC] PHP Warning:  unlink(../../assets/images/): Is a directory in /home/z99iszaulpmi/public_html/admin-panel/backend/retreat-data.php on line 17
+[13-Feb-2025 04:07:23 UTC] PHP Warning:  Undefined array key "id" in /home/z99iszaulpmi/public_html/admin-panel/backend/retreat.php on line 59
